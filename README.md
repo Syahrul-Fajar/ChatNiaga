@@ -1,93 +1,95 @@
 # ChatNiagaAI
 
-ChatNiagaAI is a Laravel-based application. This guide will help you set up the project on your local machine.
+ChatNiagaAI adalah aplikasi berbasis Laravel. Panduan ini akan membantu Anda menyiapkan proyek di mesin lokal Anda.
 
-## Prerequisites
+## Prasyarat
 
-Before you begin, ensure you have the following installed on your system:
-- [PHP](https://www.php.net/) (refer to `composer.json` for version requirements)
+Sebelum memulai, pastikan Anda telah menginstal hal-hal berikut di sistem Anda:
+- [PHP](https://www.php.net/) (lihat `composer.json` untuk persyaratan versi)
 - [Composer](https://getcomposer.org/)
 - [Node.js](https://nodejs.org/) & NPM
 - [Git](https://git-scm.com/)
-- A local server environment like [Laragon](https://laragon.org/) (recommended for Windows), XAMPP, or Docker.
+- Lingkungan server lokal seperti [Laragon](https://laragon.org/) (direkomendasikan untuk Windows), XAMPP, atau Docker.
 
-## Installation Steps
+## Langkah Instalasi
 
-Follow these steps to get the project up and running:
+Ikuti langkah-langkah berikut untuk menjalankan proyek:
 
-### 1. Clone the Repository
+### 1. Kloning Repositori
 
 ```bash
 git clone https://github.com/Syahrul-Fajar/ChatNiaga.git
 cd ChatNiaga
 ```
 
-### 2. Install Dependencies
+### 2. Instal Dependensi
 
-Install PHP dependencies using Composer:
+Instal dependensi PHP menggunakan Composer:
 
 ```bash
 composer install
 ```
 
-Install JavaScript dependencies using NPM:
+Instal dependensi JavaScript menggunakan NPM:
 
 ```bash
 npm install
 ```
 
-### 3. Environment Configuration
+### 3. Konfigurasi Lingkungan
 
-Copy the example environment file to create your local `.env` file:
+Salin file lingkungan contoh untuk membuat file `.env` lokal Anda:
 
 ```bash
 cp .env.example .env
 ```
 
-Open the `.env` file in your text editor and configure your database settings and other environment variables:
+Buka file `.env` di editor teks Anda dan konfigurasikan pengaturan basis data dan lingkungan lainnya Variabel:
 
 ```ini
 DB_CONNECTION=mysql
 DB_HOST=127.0.0.1
 DB_PORT=3306
-DB_DATABASE=your_database_name
-DB_USERNAME=your_database_user
-DB_PASSWORD=your_database_password
+DB_DATABASE=nama_database_Anda
+DB_USERNAME=pengguna_database_Anda
+DB_PASSWORD=kata_sandi_database_Anda
 ```
 
-### 4. Generate Application Key
+### 4. Hasilkan Kunci Aplikasi
 
-Generate the Laravel application key:
+Hasilkan kunci aplikasi Laravel:
 
 ```bash
 php artisan key:generate
 ```
 
-### 5. Run Migrations
+### 5. Jalankan Migrasi
 
-Run a fresh migration to set up the database structure and seed default data (if any):
+Jalankan migrasi baru untuk mengatur struktur database dan mengisi data default (jika ada):
 
 ```bash
 php artisan migrate:fresh --seed
 ```
-*Note: Ensure your database server is running and the database exists.*
+*Catatan: Pastikan server database Anda berjalan dan database ada.*
 
-### 6. Compile Assets
+### 6. Kompilasi Aset
 
-Build the frontend assets:
+Bangun aset frontend:
 
 ```bash
 npm run dev
-# Or for production:
-# npm run build
+# Atau untuk produksi:
+
+# npm run Membangun
+
 ```
 
-### 7. Run the Application
+### 7. Menjalankan Aplikasi
 
-If you are not using Laragon/XAMPP's auto-virtual hosts, you can serve the application using Artisan:
+Jika Anda tidak menggunakan virtual host otomatis Laragon/XAMPP, Anda dapat menjalankan aplikasi menggunakan Artisan:
 
 ```bash
 php artisan serve
 ```
 
-The application should now be accessible at `http://localhost:8000`.
+Aplikasi sekarang seharusnya dapat diakses di `http://localhost:8000`.
