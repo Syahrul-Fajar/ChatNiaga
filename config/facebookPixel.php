@@ -1,0 +1,4 @@
+<?php return array (
+  'FACEBOOK_ACCESS_TOKEN' => env('FACEBOOK_ACCESS_TOKEN'),
+  'FACEBOOK_PIXEL_ID' => env('FACEBOOK_PIXEL_ID'),
+);

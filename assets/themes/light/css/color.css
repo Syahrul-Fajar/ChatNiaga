@@ -1,0 +1,56 @@
+/* Default Color File  */
+
+:root {
+
+    /* secondary color*/
+    --secondary-color: #F76B6A;
+    --secondary-color-rgb: 247, 107, 106;
+
+    /* text-color 1 */
+    --text-color-1: #686868;
+
+    /* text-color 2 */
+    --text-color-2: #666;
+
+    --text-color-3: #b6b6b6;
+
+    --border-color: #e8e8e8;
+
+    /* black color */
+    --black-color: #1f1f1f;
+    --black-color-rgb: 31, 31, 31;
+
+    /* white color */
+    --white-color: #ffffff;
+    --white-color-rgb: 255, 255, 255;
+
+    /* Bg 1 */
+    --bg-1: #F7F7F7;
+
+    /* Bg 2 */
+    --bg-2: #F9FEF9;
+
+    /* Bg 3 */
+    --bg-3:  #EBF2F6;
+
+    /* Bg-4 */
+    --bg-4:  #FAFAFA;
+
+
+   
+     
+    /* Shadow 1 */
+    --shadow-1: 2px 1px 28.7px -2px rgba(155, 155, 155, 0.15);
+
+}
+
+
+
+
+
+
+
+
+
+
+

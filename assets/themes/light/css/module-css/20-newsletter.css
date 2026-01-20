@@ -1,0 +1,182 @@
+
+/* newsletter */
+.newsletter{
+    margin: 0 0 100px;
+    position: relative;
+    z-index: 1;
+}
+.newsletter-shape{
+    position: absolute;
+    left: 36%;
+    bottom: 0;
+    z-index: 1;
+    height: 100%;
+}
+.newsletter-shape img{
+    height: 100%;
+}
+.newsletter .container{
+    background-color: var(--secondary-color);
+    padding: 65px 50px;
+    border-radius: 10px;
+}
+.newsletter-title h3{
+    font-weight: 700;
+}
+.newsletter-title h3,.newsletter-title p{
+    color: var(--white-color);
+}
+.newsletter-title p{
+    max-width: 450px;
+}
+.newsletter-form{
+    position: relative;
+    margin-top: 8px;
+    max-width: 510px;
+    width: 100%;
+}
+.newsletter-mail{
+    width: 100%;
+    padding: 20px 30px;
+    border-radius: 50px;
+    font-size: 20px;
+}
+.newsletter-mail::placeholder{
+    color: rgba(var(--black-color-rgb),0.5);
+}
+.newsletter-form form .btn-1{
+    border-radius: 50px;
+    padding: 10px 30px;
+    position: absolute;
+    right: 10px;
+    top: 10px;
+}
+/* newsletter */
+
+
+/* terms and comdition */
+.privacy-section{
+    padding: 120px 0 120px;
+}
+.privacy-section-inner{
+    border: 1px solid var(--border-color);
+    border-radius: 20px;
+    padding: 50px 80px;
+}
+.privacy-section-inner h5{
+    font-size: 24px;
+    font-weight: 600;
+}
+/* terms and comdition */
+
+
+
+/* -------------------------------------------
+responsive
+--------------------------------------------- */
+/* macbook */
+@media only screen and (max-width: 1440px){
+    .newsletter {
+        padding: 0 15px;
+    }
+}
+/* macbook */
+
+/* Large screen  */
+@media only screen and (min-width: 1200px) and (max-width: 1319px) {
+    .newsletter .container{
+        max-width: 1254px;
+    }
+}
+
+/* Medium screen  */
+@media only screen and (min-width: 992px) and (max-width: 1199px) {
+    .newsletter .container{
+        max-width: 1000px;
+    }
+    .newsletter-title {
+        max-width: 316px;
+    }
+    .newsletter-shape {
+        left: 32%;
+    }
+}
+
+
+/* Tablet Layout: 768px. */
+@media only screen and (min-width: 768px) and (max-width: 991px){
+    .newsletter h3 {
+        font-size: 28px;
+        line-height: 36px;
+    }
+    .newsletter-form {
+        max-width: 480px;
+    }
+    .newsletter .container{
+        max-width: 742px;
+    }
+    .newsletter .container .justify-content-end {
+        justify-content: flex-start !important;
+        margin-top: 20px !important;
+    }
+    .newsletter-shape {
+        left: 64%;
+    }  
+}
+
+/* Mobile Layout: 320px. */
+@media only screen and (max-width: 767px){
+    .newsletter {
+        padding: 40px 15px 40px 15px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+    
+    .newsletter h3 {
+        font-size: 26px;
+        line-height: 36px;
+    }
+    .about-widget-inner p {
+        max-width: 100%;
+    }
+    .newsletter .container {
+        padding: 42px 7px;
+    }
+
+    .newsletter-form form .btn-1 {
+        padding: 5px 13px;
+        font-size: 12px;
+    }
+    .newsletter-mail {
+        padding: 15px 15px;
+    }
+    .newsletter-form {
+        margin-top: 20px;
+    }
+    .newsletter-shape {
+        display: none;
+    }
+    .newsletter {
+        margin: 0 0 60px;
+    }
+    input::placeholder{
+        font-size: 14px;
+    }
+
+    .privacy-section-inner {
+        border-radius: 10px;
+        padding: 21px 15px;
+    }
+    .privacy-section-inner h3,.privacy-section-inner h5{
+        font-size: 22px;
+    }
+    .privacy-section {
+        padding: 80px 0 80px;
+    }
+}
+
+
+/* -------------------------------------------
+responsive
+--------------------------------------------- */

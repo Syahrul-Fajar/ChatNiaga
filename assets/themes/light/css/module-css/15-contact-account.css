@@ -1,0 +1,336 @@
+.my-account{
+    padding: 120px 0 120px;
+}
+.my-account-right-container{
+    margin-left: 30px;
+    margin-right: 80px;
+}
+.my-account-tab .quote-tab__button-inner h6 {
+    font-size: 18px;
+    padding-bottom: 10px;
+}
+.my-account-tab .quote-tab__button {
+    width: 150px;
+}
+.my-account-tab .quote-tab .tab-content-box-item {
+    padding: 20px 0 0px 0;
+}
+.my-account-login-text h5{
+    font-size: 28px;
+}
+
+.my-account-form .custom-checkbox .checkmark {
+    position: absolute;
+    top: 5px;
+    left: 0;
+    height: 20px;
+    width: 20px;
+    background-color: transparent;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    transition: 0.5s;
+}
+.my-account-form .nice-select {
+    color: var(--text-color-3);
+    font-size: 20px;
+}
+.my-account-form .nice-select:after {
+    border-bottom: 2px solid var(--text-color-3);
+    border-right: 2px solid var(--text-color-3);
+    margin-top: -7px;
+    right: 18px;
+    width: 10px;
+    height: 10px;
+}
+
+.create-account {
+    text-align: center;
+}
+.create-account-media {
+    text-align: center;
+    margin-top: 20px !important;
+}
+.create-account h6 {
+    font-size: 24px;
+    display: inline;
+    background: #fff;
+    padding: 0 12px;
+}
+.create-account h5{
+    font-size: 28px;
+    font-weight: 500;
+    line-height: 36px;
+    margin-bottom: 16px;
+}
+.create-account-media ul {
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+    gap: 15px;
+    margin-bottom: 24px;
+}
+.create-account-media ul li a {
+    width: 100px;
+    height: 60px;
+    border-radius: 5px;
+    background: #EDF2F6;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+}
+
+.my-account-form .cmn-input{
+    margin-top: 15px;
+    width: 100%;
+    border-radius: 4px;
+    border: 1px solid #E0E0E0;
+    padding: 16px 16px;
+}
+.my-account-form .cmn-input::placeholder{
+    color: #A3A3A3;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 24px;
+}
+.my-account-image {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+.password-box{
+    position: relative;
+}
+.password-box i{
+    position: absolute;
+    top: 33px;
+    right: 16px;
+    cursor: pointer;
+}
+.forget-pw a{
+    margin-top: 24px;
+}
+.my-account-agree{
+    margin-bottom: 30px !important;
+}
+.my-account-agree .label-text a{
+    color: var(--secondary-color);
+}
+.my-account-tab hr {
+    margin: 35px 0 0;
+    opacity: .25;
+}
+.create-account {
+    text-align: center;
+    margin-top: -14px;
+}
+
+/* contact page */
+.contact-page{
+    padding: 120px 0 120px;
+}
+.contact-page-title{
+    font-size: 36px;
+    font-weight: 500;
+    line-height: 42px;
+    margin-bottom: 20px;
+}
+.contact-page-right-container h6{
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 28px;
+    margin-bottom: 15px;
+}
+.contact-page-right-container .contact-page-right-time h6{
+    margin-bottom: 0;
+}
+.contact-page-right-container h6 span{
+    display: contents;
+    font-size: 16px;
+    color: var(--text-color-2);
+}
+.contact-page-right-container h6 a{
+    font-size: 16px;
+}
+
+.contact-map iframe {
+    width: 100%;
+    height: 550px;
+    margin-bottom: -8px;
+}
+/* contact page */
+
+
+
+/* ----------------------------------------
+Responsive
+------------------------------------------- */
+/* Large screen  */
+@media only screen and (min-width: 1200px) and (max-width: 1319px) {
+
+}
+/* Medium screen  */
+@media only screen and (min-width: 992px) and (max-width: 1199px){
+    .contact-page {
+        padding: 80px 0 80px;
+    }
+    .contact-page-title {
+        font-size: 28px;
+        line-height: 36px;
+    }
+
+    .my-account {
+        padding: 80px 0 80px;
+    }
+
+}
+/* Tablet Layout: 768px. */
+@media only screen and (min-width: 768px) and (max-width: 991px){
+    .contact-page {
+        padding: 80px 0 80px;
+    }
+    .contact-page-title {
+        font-size: 28px;
+        line-height: 36px;
+    }
+    .contact-page-right-container {
+        margin-top: 50px;
+    }
+
+    /* my account */
+    .my-account {
+        padding: 80px 0 80px;
+    }
+    .my-account-image img{
+        width: 100%;
+    }
+    .my-account-right-container {
+        margin-left: 0;
+        margin-right: 0;
+        margin-top: 50px;
+    }
+
+    .my-account-image {
+        display: none;
+    }
+    .custom-checkbox .checkmark {
+        border: 1px solid #ddd;
+        height: 20px;
+        width: 20px;
+    }
+    .my-account-form .nice-select {
+        font-size: 18px;
+    }
+    .my-account-form .cmn-input::placeholder{
+        font-size: 18px !important;
+    }
+    .my-account-right-container {
+        margin-top: 0;
+    }
+}
+
+
+/* Mobile Layout: 320px. */
+@media only screen and (max-width: 767px){
+    .contact-page {
+        padding: 60px 0 60px;
+    }
+    .contact-page-title {
+        font-size: 24px;
+        line-height: 32px;
+    }
+    .contact-page-right-container {
+        margin-top: 50px;
+    }
+
+    /* my account */
+    .my-account {
+        padding: 80px 0 80px;
+    }
+    .my-account-image img{
+        width: 100%;
+    }
+    .my-account-right-container {
+        margin-left: 0;
+        margin-right: 0;
+        margin-top: 50px;
+    }
+    .my-account-login-text h5 {
+        font-size: 22px;
+    }
+    .my-account-form .cmn-input {
+        padding: 10px 16px;
+        font-size: 16px;
+    }
+    .my-account-form .cmn-input::placeholder{
+        font-size: 16px !important;
+    }
+    .my-account-form .forget-pw.d-flex.justify-content-between {
+        flex-direction: column;
+    }
+    .forget-pw {
+        margin-top: 15px;
+        text-align: center;
+    }
+    .forget-pw a {
+        margin-top: 0;
+        font-size: 16px;
+    }
+    .my-account-image {
+        display: none;
+    }
+    .my-account-right-container {
+        margin-top: 0;
+    }
+    .my-account-form .nice-select {
+        font-size: 16px;
+    }
+    .checkout-right-filter-btn .btn-1 {
+        padding: 12px 30px;
+    }
+    .password-box i {
+        top: 26px;
+    }
+    .create-account {
+        text-align: center;
+    }
+    .create-account h6{
+        font-size: 16px;
+        margin-top: 20px;
+    }
+    .create-account-media{
+        margin:  auto;
+    }
+    .create-account-media ul {
+        justify-content: center;
+    }
+    .invalid-feedback {
+        font-size: 16px;
+    }
+    .my-account-form .nice-select .list {
+        left: 0px !important;
+    }
+    .create-account h5 {
+        font-size: 22px;
+    }
+    .my-account-agree .custom-checkbox .checkmark {
+        height: 15px;
+        width: 15px;
+        border: 1px solid #ddd;
+        top: 9px;
+    }
+    .my-account-agree .custom-checkbox .label-text {
+        color: var(--secondary-color) !important;
+        font-size: 16px;
+    }
+    .my-account-form .my-3 {
+        font-size: 16px;
+    }
+    .my-account-right-container h4 {
+        font-size: 20px;
+        line-height: 35px;
+    }
+}
+/* ----------------------------------------
+Responsive
+------------------------------------------- */

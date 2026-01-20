@@ -1,0 +1,80 @@
+[28-Nov-2025 22:48:56 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/chatniag/public_html/config/app.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/chatniag/public_html/config/app.php on line 19
+[28-Nov-2025 22:48:58 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/chatniag/public_html/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/chatniag/public_html/config/database.php on line 18
+[28-Nov-2025 22:49:00 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/chatniag/public_html/config/mail.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/chatniag/public_html/config/mail.php on line 16
+[28-Nov-2025 22:49:01 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/chatniag/public_html/config/cache.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/chatniag/public_html/config/cache.php on line 18
+[28-Nov-2025 22:49:02 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/chatniag/public_html/config/queue.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/chatniag/public_html/config/queue.php on line 16
+[28-Nov-2025 22:49:04 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/chatniag/public_html/config/session.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/chatniag/public_html/config/session.php on line 21
+[28-Nov-2025 22:49:06 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function resource_path() in /home/chatniag/public_html/config/view.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/chatniag/public_html/config/view.php on line 17
+[28-Nov-2025 22:49:09 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/chatniag/public_html/config/filesystems.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/chatniag/public_html/config/filesystems.php on line 16
+[28-Nov-2025 22:49:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/chatniag/public_html/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/chatniag/public_html/config/services.php on line 18
+[28-Nov-2025 22:49:34 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/chatniag/public_html/config/broadcasting.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/chatniag/public_html/config/broadcasting.php on line 18
+[28-Nov-2025 23:19:20 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/chatniag/public_html/config/app.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/chatniag/public_html/config/app.php on line 19
+[28-Nov-2025 23:19:24 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/chatniag/public_html/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/chatniag/public_html/config/database.php on line 18
+[28-Nov-2025 23:19:28 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/chatniag/public_html/config/mail.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/chatniag/public_html/config/mail.php on line 16
+[28-Nov-2025 23:19:30 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/chatniag/public_html/config/cache.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/chatniag/public_html/config/cache.php on line 18
+[28-Nov-2025 23:19:34 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/chatniag/public_html/config/queue.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/chatniag/public_html/config/queue.php on line 16
+[28-Nov-2025 23:19:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/chatniag/public_html/config/session.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/chatniag/public_html/config/session.php on line 21
+[28-Nov-2025 23:19:41 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function resource_path() in /home/chatniag/public_html/config/view.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/chatniag/public_html/config/view.php on line 17
+[28-Nov-2025 23:19:47 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/chatniag/public_html/config/filesystems.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/chatniag/public_html/config/filesystems.php on line 16
+[28-Nov-2025 23:19:50 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/chatniag/public_html/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/chatniag/public_html/config/services.php on line 18
+[28-Nov-2025 23:20:34 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/chatniag/public_html/config/broadcasting.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/chatniag/public_html/config/broadcasting.php on line 18

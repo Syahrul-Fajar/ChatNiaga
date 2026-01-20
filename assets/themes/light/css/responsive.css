@@ -1,0 +1,182 @@
+@media only screen and (max-width: 7000px){
+	.page-wrapper{
+		overflow: hidden;
+	}
+}
+
+@media only screen and (max-width: 1500px){
+
+}
+
+
+/* macbook pro*/
+@media only screen and (max-width: 1680px){
+	.container {
+		max-width: 1652px;
+	}
+
+}
+/* macbook pro*/
+
+/* macbook */
+@media only screen and (max-width: 1440px){
+	.container {
+		max-width: 1430px;
+	}
+	p{
+		font-size: 16px;
+	}
+	.common-title h3 {
+		font-size: 40px;
+		line-height: 56px;
+	}
+}
+/* macbook */
+
+
+@media only screen and (max-width: 1350px){
+	.common-title h3 {
+        font-size: 38px;
+        line-height: 50px;
+    }
+}
+
+/* Large screen  */
+@media only screen and (min-width: 1200px) and (max-width: 1319px) {
+	.container {
+		max-width: 1260px;
+	}
+
+	.ribon-container {
+		width: 85%;
+	}
+	.ribon-container ul {
+		justify-content: space-between;
+		width: 100%;
+		gap: 10px;
+	}
+}
+
+@media only screen and (max-width: 1200px){
+	.common-title h3 {
+		font-size: 32px;
+		line-height: 39px;
+	}
+
+}
+
+/* Medium screen  */
+@media only screen and (min-width: 992px) and (max-width: 1199px) {
+	.prgoress_indicator {
+        right: 55px;
+        bottom: 75px;
+    }
+	.paigination ul {
+		margin-top: 20px;
+	}
+
+	.common-title h3::after {
+		height: 66%;
+		left: 0;
+		bottom: -21px;
+	}
+	p{
+		font-size: 18px;
+	}
+
+	.ribon-container {
+		width: 85%;
+		top: 12px;
+		left: 18px;
+	}
+	.ribon-container ul {
+		justify-content: space-between;
+		width: 100%;
+		gap: 10px;
+	}
+
+}
+
+@media only screen and (max-width: 991px){
+
+} 
+
+@media only screen and (min-width: 768px){
+
+}
+
+/* Tablet Layout: 768px. */
+@media only screen and (min-width: 768px) and (max-width: 991px){
+	.paigination ul {
+		margin-top: 20px;
+	}
+	.common-title h3::after {
+		height: 73%;
+	}
+	p{
+		font-size: 16px;
+	}
+}
+
+/* Mobile Layout: 320px. */
+@media only screen and (max-width: 767px){
+	p {
+		font-size: 16px;
+		line-height: 28px;
+	}
+
+	.btn-1 {
+        font-size: 16px;
+    }
+
+	.common-title {
+		margin-bottom: 40px;
+	}
+	.common-title h3 {
+		font-size: 22px;
+		line-height: 34px;
+	}
+	.common-title h3::after {
+		height: 80%;
+	}
+
+	h3, .h3 {
+		font-size: 28px;
+		font-weight: 600;
+		line-height: 40px;
+	}
+
+	.prgoress_indicator {
+		display: none;
+		right: 10px;
+		bottom: 10px;
+	}
+	.paigination ul {
+		margin-top: 20px;
+		gap: 5px;
+	}
+	.paigination ul li a {
+		font-size: 14px;
+		width: 35px;
+		height: 35px;
+	}
+
+}
+
+@media only screen and (max-width: 575px){
+	
+}
+
+@media only screen and (max-width: 400px){
+	.scroll-to-top {
+		display: none;
+	}
+}
+
+
+
+
+
+
+
+

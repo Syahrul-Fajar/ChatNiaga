@@ -1,0 +1,80 @@
+/* ----------------------------------------------------------
+TABLE OF CONTENT
+-------------------------------------------------------------
+* 1. imported styles
+* 2. preloader styles
+* 3. header styles
+* 4. banner styles
+* 5. search styles
+* 6. destination styles
+* 7. booking styles
+* 8. experience styles
+* 9. popular styles
+* 10. inspiration styles
+* 11. testimonial styles
+* 12. blog styles
+* 13. subscribe styles
+* 14. main-footer styles
+* 15. about Us styles
+* 16. destinatiom styles
+* 17. destination details styles
+* 18. package styles
+* 19. blog page styles
+* 20. blog details styles
+* 21. contact us styles
+* 22. terms & condition styles
+* 23. error page styles
+* 24. sign in styles
+* 25. sign up styles
+* 26. forget password 01 styles
+* 27. forget password 02 styles
+* 28. forget password 03 styles
+* 29. successfull login styles
+-------------------------------------------------------------
+TABLE OF CONTENT
+------------------------------------------------------------ */
+
+
+/* modul css */
+@import url('module-css/01-header.css');
+@import url('module-css/02-mobile-menu.css');
+@import url('module-css/03-banner.css');
+@import url('module-css/04-footer.css');
+@import url('module-css/05-shop.css');
+@import url('module-css/06-collection.css');
+@import url('module-css/07-offer.css');
+@import url('module-css/08-blog.css');
+@import url('module-css/09-partner.css');
+@import url('module-css/10-services.css');
+@import url('module-css/11-testimonial.css');
+@import url('module-css/12-categories.css');
+@import url('module-css/13-product.css');
+@import url('module-css/14-cart-checkout.css');
+@import url('module-css/15-contact-account.css');
+@import url('module-css/16-faq.css');
+@import url('module-css/17-about-us.css');
+@import url('module-css/18-wishlist.css');
+@import url('module-css/20-newsletter.css');
+@import url('module-css/21-order-tracking.css');
+@import url('module-css/22-verification.css');
+
+/*  */
+@import url('01-global.css');
+@import url('color.css');
+@import url('responsive.css');
+@import url('all.min.css');
+@import url('fancy-box-carusol.css');
+@import url('flaticon.css');
+@import url('animate.css');
+@import url('icomoon.css');
+@import url('jquery.fancybox.min.css');
+@import url('swiper.min.css');
+@import url('rtl.css');
+@import url('elpath.css');
+@import url('select2.min.css');
+@import url('nice-select.css');
+@import url('flatpickr-min.css');
+@import url('odometer-theme-default.css');
+@import url('owl.css');
+@import url('magnific-popup.css');
+@import url('intlTelInput.min.css');
